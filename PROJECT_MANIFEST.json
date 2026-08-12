@@ -1,0 +1,30 @@
+{
+  "project": "Baykuş Açısı Tarot",
+  "png_assets": 81,
+  "drawable_cards": 78,
+  "non_drawable_assets": {
+    "card_back": "Lavanta ve altınla süslenmiş simetrik kart arkası.webp",
+    "logo": "Tarot gözlü bilge baykuş logosu.webp",
+    "decorative": "Lavanta göğünde altın yıldızlar.webp"
+  },
+  "primary_engine": "Groq via Netlify Function",
+  "fallback_engine": "Local TypeScript",
+  "required_env": [
+    "GROQ_API_KEY"
+  ],
+  "optional_env": [
+    "GROQ_MODEL"
+  ],
+  "version": "2.0 - Baykus Acisi two-stage reading method",
+  "reading_method": {
+    "phase_1": "1-12 Major Arcana cards (default 5), one shared narrative, no reversed-card distinction",
+    "phase_2": "one clear follow-up question + exactly 5 Minor Arcana cards",
+    "style": "connected conversational narrative, not card-by-card dictionary definitions"
+  },
+  "platform": "Cloudflare Pages",
+  "asset_format": "WebP",
+  "asset_count": 81,
+  "asset_total_mb": 11.98,
+  "api_route": "/api/tarot-reading",
+  "function_file": "functions/api/tarot-reading.ts"
+}

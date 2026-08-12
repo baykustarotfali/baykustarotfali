@@ -1,0 +1,36 @@
+GITHUB WEB YUKLEME SIRASI
+
+ZIP dosyasını GitHub'a yükleme. Önce bilgisayarında ZIP'i aç.
+
+1. GitHub'da yeni repository oluştur.
+2. İlk yüklemede proje kodlarını yükle:
+   - src/
+   - functions/
+   - index.html
+   - package.json
+   - vite.config.ts
+   - tsconfig*.json
+   - .gitignore
+   - .env.example
+   - .dev.vars.example
+   - README.md
+   - CLOUDFLARE_DEPLOY_TR.md
+   - diğer küçük JSON/MD dosyaları
+
+3. İkinci yüklemede public/ klasörünü yükle.
+   public/tarot/ altında 81 adet WebP görsel vardır ve hepsi 25 MB sınırının çok altındadır.
+
+YÜKLEME:
+- node_modules/ yükleme.
+- dist/ yükleme.
+- .dev.vars yükleme.
+- Gerçek GROQ_API_KEY değerini GitHub'a kesinlikle yazma.
+
+CLOUDFLARE BUILD:
+Build command: npm run build
+Build output: dist
+
+SECRET:
+GROQ_API_KEY
+Opsiyonel:
+GROQ_MODEL=llama-3.3-70b-versatile

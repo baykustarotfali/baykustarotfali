@@ -1,16 +1,40 @@
-## Hi there 👋
+# Baykuş Açısı Tarot — Cloudflare Pages sürümü
 
-<!--
-**baykustarotfali/baykustarotfali** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+React + Vite + TypeScript tabanlı tarot uygulaması. Groq AI ana yorum motorudur; API hatasında local fallback motoru devreye girer.
 
-Here are some ideas to get you started:
+## Cloudflare mimarisi
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Frontend endpoint: `/api/tarot-reading`
+- Pages Function: `functions/api/tarot-reading.ts`
+- Secret: `GROQ_API_KEY`
+- Opsiyonel model: `GROQ_MODEL`
+- Build: `npm run build`
+- Output: `dist`
+
+## Görseller
+
+81 görsel `public/tarot/` altında optimize edilmiş WebP biçimindedir. Kod içindeki 81 görsel referansı bu dosyalarla eşleşir.
+
+## Local frontend
+
+```bash
+npm install
+npm run dev
+```
+
+## Cloudflare Pages Functions ile local test
+
+`.dev.vars.example` dosyasını `.dev.vars` olarak kopyalayın ve kendi `GROQ_API_KEY` değerinizi yazın. `.dev.vars` Git'e gönderilmez.
+
+```bash
+npm install
+npm run cf:dev
+```
+
+## GitHub + Cloudflare deploy
+
+Ayrıntılı Türkçe talimat için `CLOUDFLARE_DEPLOY_TR.md` dosyasını okuyun.
+
+## Güvenlik
+
+`GROQ_API_KEY` frontend koduna yazılmaz. Cloudflare'da **Workers & Pages → proje → Settings → Variables and Secrets** bölümünden secret olarak eklenir.
